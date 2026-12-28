@@ -39,3 +39,15 @@ obj_allflags = Language: change to the next one
 end_rock_desc = A small square of grass floats in the dark. On it stands one huge grey rock, with three bright blue diamonds stuck in it. The hand is on it.
 end_craft = The big rock is broken
 end_craft_desc = The three blue diamonds come free and float over the grass.
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

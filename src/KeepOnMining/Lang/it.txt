@@ -39,3 +39,15 @@ obj_allflags = Lingua: passa alla prossima
 end_rock_desc = Un piccolo quadrato d'erba galleggia nel buio. Sopra c'è un'unica, enorme roccia grigia, con tre diamanti di un azzurro brillante incastonati. La mano è su di essa.
 end_craft = La grande roccia è spaccata
 end_craft_desc = I tre diamanti azzurri si staccano e fluttuano sopra l'erba.
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

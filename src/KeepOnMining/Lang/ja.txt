@@ -39,3 +39,15 @@ obj_allflags = 言語：次の言語に切り替え
 end_rock_desc = 暗闇の中に、小さな四角い草地が浮かんでいます。その上に巨大な灰色の岩がひとつ立ち、鮮やかな青いダイヤモンドが3つ埋まっています。手はその上にあります。
 end_craft = 大きな岩が砕けました
 end_craft_desc = 3つの青いダイヤモンドが岩から離れ、草の上に浮かびます。
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

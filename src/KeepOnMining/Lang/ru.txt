@@ -39,3 +39,15 @@ obj_allflags = Язык: перейти к следующему
 end_rock_desc = В темноте парит маленький квадрат травы. На нём стоит один огромный серый камень, в котором застряли три ярко-синих алмаза. Рука лежит на нём.
 end_craft = Большой камень разбит
 end_craft_desc = Три синих алмаза освобождаются и парят над травой.
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

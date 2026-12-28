@@ -39,3 +39,15 @@ obj_allflags = 언어: 다음 언어로 바꾸기
 end_rock_desc = 어둠 속에 작은 네모난 풀밭이 떠 있습니다. 그 위에 거대한 회색 바위 하나가 서 있고, 선명한 파란색 다이아몬드 세 개가 박혀 있습니다. 손이 그 위에 놓여 있습니다.
 end_craft = 큰 바위가 부서졌습니다
 end_craft_desc = 파란 다이아몬드 세 개가 빠져나와 풀밭 위에 떠 있습니다.
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

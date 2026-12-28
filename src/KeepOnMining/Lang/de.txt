@@ -39,3 +39,15 @@ obj_allflags = Sprache: zur nächsten wechseln
 end_rock_desc = Ein kleines Quadrat aus Gras schwebt im Dunkeln. Darauf steht ein einziger, riesiger grauer Felsen, in dem drei leuchtend blaue Diamanten stecken. Die Hand liegt darauf.
 end_craft = Der große Felsen ist zerbrochen
 end_craft_desc = Die drei blauen Diamanten lösen sich und schweben über dem Gras.
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

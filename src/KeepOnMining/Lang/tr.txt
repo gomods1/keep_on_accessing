@@ -39,3 +39,15 @@ obj_allflags = Dil: sonrakine geç
 end_rock_desc = Karanlıkta küçük bir çimen kare süzülüyor. Üzerinde tek, dev bir gri kaya duruyor; içine üç parlak mavi elmas gömülü. El kayanın üzerinde.
 end_craft = Büyük kaya kırıldı
 end_craft_desc = Üç mavi elmas serbest kalıp çimenin üzerinde süzülüyor.
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

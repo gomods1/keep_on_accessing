@@ -39,3 +39,15 @@ obj_allflags = 语言：切换到下一种
 end_rock_desc = 黑暗中漂浮着一小块方形草地。草地上立着一块巨大的灰色岩石，嵌着三颗亮蓝色的钻石。手放在岩石上。
 end_craft = 巨大的岩石碎了
 end_craft_desc = 三颗蓝色钻石脱落出来，漂浮在草地上方。
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文

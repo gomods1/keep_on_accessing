@@ -39,3 +39,15 @@ obj_allflags = Langue : passer à la suivante
 end_rock_desc = Un petit carré d'herbe flotte dans le noir. Dessus se dresse une seule roche grise, énorme, où sont incrustés trois diamants d'un bleu éclatant. La main est posée dessus.
 end_craft = La grosse roche est brisée
 end_craft_desc = Les trois diamants bleus se détachent et flottent au-dessus de l'herbe.
+# The flag buttons of the game's settings: each language in its own name, the same in every file.
+obj_english = English
+obj_french = Français
+obj_italian = Italiano
+obj_german = Deutsch
+obj_spanish = Español
+obj_japanese = 日本語
+obj_korean = 한국어
+obj_polish = Polski
+obj_portugese = Português
+obj_russian = Русский
+obj_chinese = 简体中文
