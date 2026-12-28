@@ -1,0 +1,14 @@
+# The games' code, texts and art: copyrighted reference material, never committed or shipped.
+/re/
+/shots/
+# Third-party downloads (Prism, BepInEx) and build output.
+/vendor/
+/release/
+/dist/
+bin/
+obj/
+__pycache__/
+*.pyc
+/tools/.pid_*
+# The user's decisions in their own words: kept on this machine only.
+/DECISIONS.md

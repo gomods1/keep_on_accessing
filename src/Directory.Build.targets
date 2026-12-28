@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup><FrameworkPathOverride>$(ManagedPath)</FrameworkPathOverride></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="mscorlib"><HintPath>$(ManagedPath)\mscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="netstandard"><HintPath>$(ManagedPath)\netstandard.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System"><HintPath>$(ManagedPath)\System.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="System.Core"><HintPath>$(ManagedPath)\System.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BepInEx"><HintPath>$(VendorPath)\bepinex\BepInEx\core\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(VendorPath)\bepinex\BepInEx\core\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="$(ManagedPath)\UnityEngine*.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(ManagedPath)\Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>
+    <EmbeddedResource Include="Lang\*.txt" LogicalName="lang.%(Filename).txt" WithCulture="false" />
+    <EmbeddedResource Include="Cues\*.wav" LogicalName="cue.%(Filename).wav" WithCulture="false" />
+  </ItemGroup>
+  <!-- Deploy on build: each game's mod takes the framework and Prism along. -->
+  <Target Name="DeployToGame" AfterTargets="Build" Condition="'$(GameKey)' != '' And Exists('$(GamePath)\BepInEx') And '$(NoDeploy)' != 'true'">
+    <PropertyGroup><PluginDir>$(GamePath)\BepInEx\plugins\KomAccess</PluginDir></PropertyGroup>
+    <MakeDir Directories="$(PluginDir)" />
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll;$(OutputPath)KomAccess.Framework.dll" DestinationFolder="$(PluginDir)" />
+    <Copy SourceFiles="$(VendorPath)\prism\prism.dll" DestinationFolder="$(PluginDir)" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

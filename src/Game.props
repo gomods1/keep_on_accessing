@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <!-- Directory.Build.props runs before GameKey is known, so the game's paths are set here. -->
+    <GamePath Condition="'$(GameKey)' == 'worlds'">$(WorldsPath)</GamePath>
+    <ManagedPath Condition="'$(GameKey)' == 'worlds'">$(WorldsPath)\Keep on Mining! - Worlds_Data\Managed</ManagedPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Lets the mod read the game's private members; Mono does not enforce visibility at run time. -->
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.2" PrivateAssets="all" />
+    <Reference Include="Assembly-CSharp" Publicize="true"><HintPath>$(ManagedPath)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <ProjectReference Include="..\Framework\Framework.csproj" />
+  </ItemGroup>
+</Project>

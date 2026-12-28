@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>KeepOnMiningWorldsAccess</AssemblyName><GameKey>worlds</GameKey></PropertyGroup>
+  <Import Project="..\Game.props" />
+</Project>

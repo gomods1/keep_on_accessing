@@ -1,0 +1,24 @@
+<Project>
+  <PropertyGroup>
+    <!-- Both games run Unity 6000.4.3f1 on MonoBleedingEdge, x64. The framework is built against the first game's Unity assemblies. -->
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <RootNamespace>KomAccess</RootNamespace>
+    <Version>0.1.0</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <Nullable>disable</Nullable>
+    <NoWarn>$(NoWarn);CS0649;CS0169;CS0436;MSB3277;CS0618;CS1701;CS1702</NoWarn>
+    <DefineConstants Condition="'$(Configuration)' == 'Debug'">$(DefineConstants);DEV</DefineConstants>
+    <SteamCommon Condition="'$(SteamCommon)' == ''">C:\Program Files (x86)\Steam\steamapps\common</SteamCommon>
+    <Kom1Path>$(SteamCommon)\Keep on Mining!</Kom1Path>
+    <WorldsPath>$(SteamCommon)\Keep on Mining! - Worlds</WorldsPath>
+    <VendorPath>$(MSBuildThisFileDirectory)..\vendor</VendorPath>
+    <GamePath Condition="'$(GameKey)' == 'worlds'">$(WorldsPath)</GamePath>
+    <GamePath Condition="'$(GamePath)' == ''">$(Kom1Path)</GamePath>
+    <ManagedPath Condition="'$(GameKey)' == 'worlds'">$(WorldsPath)\Keep on Mining! - Worlds_Data\Managed</ManagedPath>
+    <ManagedPath Condition="'$(ManagedPath)' == ''">$(Kom1Path)\Keep on Mining!_Data\Managed</ManagedPath>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+</Project>
