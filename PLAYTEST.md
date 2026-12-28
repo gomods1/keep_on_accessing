@@ -11,3 +11,6 @@
 
 ## 2026-12-28, session 2 (agent, development build of Worlds)
 - The epilepsy warning is read and closes with Enter. The mod's language was changed through all twelve languages in its settings: every table loads, no missing string, no bad format.
+
+## 2026-12-28, first ordinary play of Worlds (development build, one round)
+- Epilepsy warning, first tutorial, settings, title, a round with 6 gold ore, tutorial, results. No errors. The mod spoke English over a Spanish game only because a test had forced its language; "auto" follows the game.
